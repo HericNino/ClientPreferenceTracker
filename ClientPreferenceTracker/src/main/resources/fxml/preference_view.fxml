@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="hr.tvz.java.controllers.PreferenceViewController"
+            prefHeight="600.0" prefWidth="1000.0">
+
+    <top>
+        <VBox>
+            <ToolBar>
+                <Label text="Pregled preferencija" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Osvježi" onAction="#refreshData"/>
+            </ToolBar>
+            <HBox spacing="20" style="-fx-padding: 10;">
+                <Label fx:id="totalLabel" text="Ukupno preferencija: 0"/>
+                <Label fx:id="avgRatingLabel" text="Prosječna ocjena: 0.0"/>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="preferenceTable">
+            <columns>
+                <TableColumn fx:id="idColumn" text="ID" prefWidth="50"/>
+                <TableColumn fx:id="clientColumn" text="Klijent" prefWidth="200"/>
+                <TableColumn fx:id="itemTypeColumn" text="Tip" prefWidth="100"/>
+                <TableColumn fx:id="itemColumn" text="Stavka" prefWidth="200"/>
+                <TableColumn fx:id="ratingColumn" text="Ocjena" prefWidth="150"/>
+                <TableColumn fx:id="notesColumn" text="Napomene" prefWidth="250"/>
+            </columns>
+            <columnResizePolicy>
+                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+            </columnResizePolicy>
+        </TableView>
+    </center>
+</BorderPane>

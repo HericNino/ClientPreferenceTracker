@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="hr.tvz.java.controllers.AdminDashboardController"
+            prefHeight="700.0" prefWidth="1000.0">
+
+    <top>
+        <VBox>
+            <MenuBar>
+                <Menu text="Datoteka">
+                    <MenuItem text="Nova preferencija" onAction="#handleNewPreference"/>
+                    <SeparatorMenuItem/>
+                    <MenuItem text="Odjava" onAction="#handleLogout"/>
+                </Menu>
+                <Menu text="Klijenti">
+                    <MenuItem text="Pregled klijenata" onAction="#showClients"/>
+                    <MenuItem text="Novi klijent" onAction="#handleNewClient"/>
+                </Menu>
+                <Menu text="Preferencije">
+                    <MenuItem text="Pregled preferencija" onAction="#showPreferences"/>
+                    <MenuItem text="Nova preferencija" onAction="#handleNewPreference"/>
+                </Menu>
+                <Menu text="Izvještaji">
+                    <MenuItem text="Povijest promjena" onAction="#showChangeHistory"/>
+                </Menu>
+                <Menu text="Pomoć">
+                    <MenuItem text="O aplikaciji" onAction="#showAbout"/>
+                </Menu>
+            </MenuBar>
+
+            <ToolBar>
+                <Button text="Novi klijent" onAction="#handleNewClient"/>
+                <Button text="Nova preferencija" onAction="#handleNewPreference"/>
+                <Separator/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label text="Korisnik: "/>
+                <Label fx:id="userLabel" style="-fx-font-weight: bold;"/>
+                <Label text=" | Uloga: "/>
+                <Label fx:id="roleLabel" style="-fx-font-weight: bold;"/>
+                <Separator/>
+                <Button text="Odjava" onAction="#handleLogout"/>
+            </ToolBar>
+        </VBox>
+    </top>
+
+    <center>
+        <TabPane fx:id="mainTabPane">
+            <Tab text="Dashboard" closable="false">
+                <VBox spacing="20">
+                    <padding>
+                        <Insets top="20" right="20" bottom="20" left="20"/>
+                    </padding>
+
+                    <Label text="Dobrodošli u Client Preference Tracker!"
+                           style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+                    <HBox spacing="20">
+                        <VBox spacing="10" prefWidth="200" style="-fx-background-color: #f0f0f0; -fx-padding: 15;">
+                            <Label text="Ukupno klijenata" style="-fx-font-size: 12px;"/>
+                            <Label fx:id="totalClientsLabel" text="0"
+                                   style="-fx-font-size: 28px; -fx-font-weight: bold;"/>
+                        </VBox>
+
+                        <VBox spacing="10" prefWidth="200" style="-fx-background-color: #f0f0f0; -fx-padding: 15;">
+                            <Label text="Ukupno proizvoda" style="-fx-font-size: 12px;"/>
+                            <Label fx:id="totalProductsLabel" text="0"
+                                   style="-fx-font-size: 28px; -fx-font-weight: bold;"/>
+                        </VBox>
+
+                        <VBox spacing="10" prefWidth="200" style="-fx-background-color: #f0f0f0; -fx-padding: 15;">
+                            <Label text="Ukupno preferencija" style="-fx-font-size: 12px;"/>
+                            <Label fx:id="totalPreferencesLabel" text="0"
+                                   style="-fx-font-size: 28px; -fx-font-weight: bold;"/>
+                        </VBox>
+
+                        <VBox spacing="10" prefWidth="200" style="-fx-background-color: #f0f0f0; -fx-padding: 15;">
+                            <Label text="Prosječna ocjena" style="-fx-font-size: 12px;"/>
+                            <Label fx:id="avgRatingLabel" text="0.0"
+                                   style="-fx-font-size: 28px; -fx-font-weight: bold;"/>
+                        </VBox>
+                    </HBox>
+
+                    <Separator/>
+
+                    <Label text="Brze akcije:" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+                    <HBox spacing="10">
+                        <Button text="Dodaj klijenta" onAction="#handleNewClient" prefWidth="150"/>
+                        <Button text="Nova preferencija" onAction="#handleNewPreference" prefWidth="150"/>
+                        <Button text="Povijest promjena" onAction="#showChangeHistory" prefWidth="150"/>
+                    </HBox>
+                </VBox>
+            </Tab>
+        </TabPane>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-background-color: #e0e0e0; -fx-padding: 5;">
+            <padding>
+                <Insets left="10" right="10" top="5" bottom="5"/>
+            </padding>
+            <Label text="Client Preference Tracker v1.0 - TVZ 2024/2025"/>
+        </HBox>
+    </bottom>
+</BorderPane>

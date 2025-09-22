@@ -1,0 +1,237 @@
+2025-08-23 18:00:21.904 [JavaFX Application Thread] INFO  hr.tvz.java.main.Main - Pokretanje aplikacije Client Preference Tracker
+2025-08-23 18:00:21.920 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Učitano 2 korisnika
+2025-08-23 18:00:22.038 [JavaFX Application Thread] INFO  h.t.java.controllers.LoginController - Inicijalizacija login kontrolera
+2025-08-23 18:00:22.271 [JavaFX Application Thread] INFO  hr.tvz.java.main.Main - Pokretanje pozadinskih niti
+2025-08-23 18:00:22.272 [NotificationThread] INFO  h.t.java.threads.NotificationThread - NotificationThread pokrenuta
+2025-08-23 18:00:22.413 [JavaFX Application Thread] INFO  h.t.java.database.DatabaseConnection - Uspjesno povezano s bazom podataka
+2025-08-23 18:00:22.413 [JavaFX Application Thread] INFO  hr.tvz.java.entities.Repository - Kreiran repozitorij za: Preference
+2025-08-23 18:00:22.426 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Učitano 1 promjena iz datoteke
+2025-08-23 18:00:22.426 [ReportGeneratorThread] INFO  h.t.j.threads.ReportGeneratorThread - ReportGeneratorThread pokrenuta
+2025-08-23 18:00:22.427 [pool-3-thread-1] INFO  h.t.j.threads.ReportGeneratorThread - Početak generiranja izvještaja
+2025-08-23 18:00:22.427 [JavaFX Application Thread] INFO  h.t.java.threads.ChangeLoggerThread - Učitano 1 postojećih promjena
+2025-08-23 18:00:22.428 [ChangeLoggerThread] INFO  h.t.java.threads.ChangeLoggerThread - ChangeLoggerThread pokrenuta
+2025-08-23 18:00:22.459 [pool-3-thread-1] INFO  h.t.j.threads.ReportGeneratorThread - Izvještaj generiran s 0 stavki
+2025-08-23 18:00:22.460 [NotificationThread] INFO  h.t.java.threads.NotificationThread - Procesuiranje notifikacije tipa : REPORT
+2025-08-23 18:00:22.460 [NotificationThread] INFO  h.t.java.threads.NotificationThread - Notifikacija poslana na 0 primatelja
+2025-08-23 18:00:26.963 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Pokušaj prijave korisnika: admin
+2025-08-23 18:00:27.314 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Korisnik admin uspješno prijavljen
+2025-08-23 18:00:27.314 [JavaFX Application Thread] INFO  h.t.java.controllers.LoginController - Uspješna prijava korisnika: admin
+2025-08-23 18:00:27.319 [JavaFX Application Thread] ERROR h.t.java.controllers.LoginController - Greška pri učitavanju glavnog ekrana
+javafx.fxml.LoadException: Error resolving onAction='#handleExport', either the event handler is not in the Namespace or there is an error in the script.
+/Users/ninoheric/Desktop/preferencetracker/ClientPreferenceTracker/target/classes/fxml/admin_dashboard.fxml:18
+
+	at javafx.fxml@26-ea/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2688)
+	at javafx.fxml@26-ea/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:610)
+	at javafx.fxml@26-ea/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:770)
+	at javafx.fxml@26-ea/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2939)
+	at javafx.fxml@26-ea/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2624)
+	at javafx.fxml@26-ea/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2533)
+	at javafx.fxml@26-ea/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2503)
+	at hr.tvz.java.controllers.LoginController.loadMainScreen(LoginController.java:79)
+	at hr.tvz.java.controllers.LoginController.handleLogin(LoginController.java:59)
+	at hr.tvz.java.controllers.LoginController.lambda$initialize$0(LoginController.java:36)
+	at javafx.base@26-ea/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base@26-ea/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232)
+	at javafx.base@26-ea/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189)
+	at javafx.base@26-ea/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base@26-ea/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base@26-ea/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@26-ea/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base@26-ea/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@26-ea/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base@26-ea/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@26-ea/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base@26-ea/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base@26-ea/javafx.event.Event.fireEvent(Event.java:199)
+	at javafx.graphics@26-ea/javafx.scene.Node.fireEvent(Node.java:9026)
+	at javafx.controls@26-ea/com.sun.javafx.scene.control.behavior.TextFieldBehavior.fire(TextFieldBehavior.java:164)
+	at javafx.controls@26-ea/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base@26-ea/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base@26-ea/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base@26-ea/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232)
+	at javafx.base@26-ea/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189)
+	at javafx.base@26-ea/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base@26-ea/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base@26-ea/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@26-ea/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base@26-ea/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@26-ea/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base@26-ea/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@26-ea/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base@26-ea/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.graphics@26-ea/javafx.scene.Scene.processKeyEvent(Scene.java:2257)
+	at javafx.graphics@26-ea/javafx.scene.Scene$ScenePeerListener.keyEvent(Scene.java:2791)
+	at javafx.graphics@26-ea/com.sun.javafx.tk.quantum.GlassViewEventHandler$KeyEventNotification.get(GlassViewEventHandler.java:176)
+	at javafx.graphics@26-ea/com.sun.javafx.tk.quantum.GlassViewEventHandler$KeyEventNotification.get(GlassViewEventHandler.java:120)
+	at javafx.graphics@26-ea/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics@26-ea/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleKeyEvent(GlassViewEventHandler.java:204)
+	at javafx.graphics@26-ea/com.sun.glass.ui.View.handleKeyEvent(View.java:563)
+	at javafx.graphics@26-ea/com.sun.glass.ui.View.notifyKeyAndReturnConsumed(View.java:1008)
+2025-08-23 18:04:30.021 [JavaFX Application Thread] INFO  hr.tvz.java.main.Main - Pokretanje aplikacije Client Preference Tracker
+2025-08-23 18:04:30.034 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Učitano 2 korisnika
+2025-08-23 18:04:30.130 [JavaFX Application Thread] INFO  h.t.java.controllers.LoginController - Inicijalizacija login kontrolera
+2025-08-23 18:04:30.350 [JavaFX Application Thread] INFO  hr.tvz.java.main.Main - Pokretanje pozadinskih niti
+2025-08-23 18:04:30.350 [NotificationThread] INFO  h.t.java.threads.NotificationThread - NotificationThread pokrenuta
+2025-08-23 18:04:30.448 [JavaFX Application Thread] INFO  h.t.java.database.DatabaseConnection - Uspjesno povezano s bazom podataka
+2025-08-23 18:04:30.448 [JavaFX Application Thread] INFO  hr.tvz.java.entities.Repository - Kreiran repozitorij za: Preference
+2025-08-23 18:04:30.461 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Učitano 1 promjena iz datoteke
+2025-08-23 18:04:30.462 [ReportGeneratorThread] INFO  h.t.j.threads.ReportGeneratorThread - ReportGeneratorThread pokrenuta
+2025-08-23 18:04:30.462 [pool-2-thread-1] INFO  h.t.j.threads.ReportGeneratorThread - Početak generiranja izvještaja
+2025-08-23 18:04:30.463 [JavaFX Application Thread] INFO  h.t.java.threads.ChangeLoggerThread - Učitano 1 postojećih promjena
+2025-08-23 18:04:30.463 [ChangeLoggerThread] INFO  h.t.java.threads.ChangeLoggerThread - ChangeLoggerThread pokrenuta
+2025-08-23 18:04:30.490 [pool-2-thread-1] INFO  h.t.j.threads.ReportGeneratorThread - Izvještaj generiran s 0 stavki
+2025-08-23 18:04:30.491 [NotificationThread] INFO  h.t.java.threads.NotificationThread - Procesuiranje notifikacije tipa : REPORT
+2025-08-23 18:04:30.492 [NotificationThread] INFO  h.t.java.threads.NotificationThread - Notifikacija poslana na 0 primatelja
+2025-08-23 18:04:34.096 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Pokušaj prijave korisnika: admin
+2025-08-23 18:04:34.440 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Korisnik admin uspješno prijavljen
+2025-08-23 18:04:34.440 [JavaFX Application Thread] INFO  h.t.java.controllers.LoginController - Uspješna prijava korisnika: admin
+2025-08-23 18:04:34.445 [JavaFX Application Thread] ERROR h.t.java.controllers.LoginController - Greška pri učitavanju glavnog ekrana
+javafx.fxml.LoadException: Error resolving onAction='#handleExport', either the event handler is not in the Namespace or there is an error in the script.
+/Users/ninoheric/Desktop/preferencetracker/ClientPreferenceTracker/target/classes/fxml/admin_dashboard.fxml:18
+
+	at javafx.fxml@26-ea/javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2688)
+	at javafx.fxml@26-ea/javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:610)
+	at javafx.fxml@26-ea/javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:770)
+	at javafx.fxml@26-ea/javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2939)
+	at javafx.fxml@26-ea/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2624)
+	at javafx.fxml@26-ea/javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2533)
+	at javafx.fxml@26-ea/javafx.fxml.FXMLLoader.load(FXMLLoader.java:2503)
+	at hr.tvz.java.controllers.LoginController.loadMainScreen(LoginController.java:79)
+	at hr.tvz.java.controllers.LoginController.handleLogin(LoginController.java:59)
+	at hr.tvz.java.controllers.LoginController.lambda$initialize$0(LoginController.java:36)
+	at javafx.base@26-ea/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at javafx.base@26-ea/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232)
+	at javafx.base@26-ea/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189)
+	at javafx.base@26-ea/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base@26-ea/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base@26-ea/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@26-ea/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base@26-ea/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@26-ea/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base@26-ea/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@26-ea/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base@26-ea/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.base@26-ea/javafx.event.Event.fireEvent(Event.java:199)
+	at javafx.graphics@26-ea/javafx.scene.Node.fireEvent(Node.java:9026)
+	at javafx.controls@26-ea/com.sun.javafx.scene.control.behavior.TextFieldBehavior.fire(TextFieldBehavior.java:164)
+	at javafx.controls@26-ea/com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at javafx.base@26-ea/com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at javafx.base@26-ea/com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at javafx.base@26-ea/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232)
+	at javafx.base@26-ea/com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189)
+	at javafx.base@26-ea/com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at javafx.base@26-ea/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at javafx.base@26-ea/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@26-ea/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base@26-ea/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@26-ea/com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at javafx.base@26-ea/com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at javafx.base@26-ea/com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at javafx.base@26-ea/com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.graphics@26-ea/javafx.scene.Scene.processKeyEvent(Scene.java:2257)
+	at javafx.graphics@26-ea/javafx.scene.Scene$ScenePeerListener.keyEvent(Scene.java:2791)
+	at javafx.graphics@26-ea/com.sun.javafx.tk.quantum.GlassViewEventHandler$KeyEventNotification.get(GlassViewEventHandler.java:176)
+	at javafx.graphics@26-ea/com.sun.javafx.tk.quantum.GlassViewEventHandler$KeyEventNotification.get(GlassViewEventHandler.java:120)
+	at javafx.graphics@26-ea/com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at javafx.graphics@26-ea/com.sun.javafx.tk.quantum.GlassViewEventHandler.handleKeyEvent(GlassViewEventHandler.java:204)
+	at javafx.graphics@26-ea/com.sun.glass.ui.View.handleKeyEvent(View.java:563)
+	at javafx.graphics@26-ea/com.sun.glass.ui.View.notifyKeyAndReturnConsumed(View.java:1008)
+2025-08-23 18:05:41.429 [JavaFX Application Thread] INFO  hr.tvz.java.main.Main - Pokretanje aplikacije Client Preference Tracker
+2025-08-23 18:05:41.444 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Učitano 2 korisnika
+2025-08-23 18:05:41.541 [JavaFX Application Thread] INFO  h.t.java.controllers.LoginController - Inicijalizacija login kontrolera
+2025-08-23 18:05:41.751 [JavaFX Application Thread] INFO  hr.tvz.java.main.Main - Pokretanje pozadinskih niti
+2025-08-23 18:05:41.752 [NotificationThread] INFO  h.t.java.threads.NotificationThread - NotificationThread pokrenuta
+2025-08-23 18:05:41.853 [JavaFX Application Thread] INFO  h.t.java.database.DatabaseConnection - Uspjesno povezano s bazom podataka
+2025-08-23 18:05:41.854 [JavaFX Application Thread] INFO  hr.tvz.java.entities.Repository - Kreiran repozitorij za: Preference
+2025-08-23 18:05:41.865 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Učitano 1 promjena iz datoteke
+2025-08-23 18:05:41.865 [ReportGeneratorThread] INFO  h.t.j.threads.ReportGeneratorThread - ReportGeneratorThread pokrenuta
+2025-08-23 18:05:41.866 [pool-2-thread-1] INFO  h.t.j.threads.ReportGeneratorThread - Početak generiranja izvještaja
+2025-08-23 18:05:41.867 [JavaFX Application Thread] INFO  h.t.java.threads.ChangeLoggerThread - Učitano 1 postojećih promjena
+2025-08-23 18:05:41.867 [ChangeLoggerThread] INFO  h.t.java.threads.ChangeLoggerThread - ChangeLoggerThread pokrenuta
+2025-08-23 18:05:41.889 [pool-2-thread-1] INFO  h.t.j.threads.ReportGeneratorThread - Izvještaj generiran s 0 stavki
+2025-08-23 18:05:41.890 [NotificationThread] INFO  h.t.java.threads.NotificationThread - Procesuiranje notifikacije tipa : REPORT
+2025-08-23 18:05:41.890 [NotificationThread] INFO  h.t.java.threads.NotificationThread - Notifikacija poslana na 0 primatelja
+2025-08-23 18:05:44.734 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Pokušaj prijave korisnika: admin
+2025-08-23 18:05:45.091 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Korisnik admin uspješno prijavljen
+2025-08-23 18:05:45.091 [JavaFX Application Thread] INFO  h.t.java.controllers.LoginController - Uspješna prijava korisnika: admin
+2025-08-23 18:05:45.110 [JavaFX Application Thread] INFO  h.t.j.c.AdminDashboardController - Inicijalizacija Admin Dashboard kontrolera
+2025-08-23 18:05:45.111 [DataRefreshThread] INFO  h.tvz.java.threads.DataRefreshThread - DataRefreshThread pokrenuta s intervalom 30000 ms
+2025-08-23 18:05:50.976 [JavaFX Application Thread] INFO  h.t.j.c.AdminDashboardController - Prikaz klijenata
+2025-08-23 18:05:51.016 [JavaFX Application Thread] INFO  h.t.j.c.ClientManagementController - Inicijalizacija Client Management kontrolera
+2025-08-23 18:05:51.016 [JavaFX Application Thread] INFO  hr.tvz.java.entities.Repository - Kreiran repozitorij za: Client
+2025-08-23 18:05:51.019 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Učitano 1 promjena iz datoteke
+2025-08-23 18:05:51.023 [JavaFX Application Thread] INFO  hr.tvz.java.services.ClientService - Dohvaćeno 1 klijenata
+2025-08-23 18:05:51.024 [JavaFX Application Thread] INFO  h.t.j.c.ClientManagementController - Učitano 1 klijenata
+2025-08-23 18:05:53.119 [JavaFX Application Thread] INFO  h.t.j.c.AdminDashboardController - Otvaranje forme za novog klijenta
+2025-08-23 18:05:53.125 [JavaFX Application Thread] INFO  h.t.j.c.ClientManagementController - Inicijalizacija Client Management kontrolera
+2025-08-23 18:05:53.125 [JavaFX Application Thread] INFO  hr.tvz.java.entities.Repository - Kreiran repozitorij za: Client
+2025-08-23 18:05:53.125 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Učitano 1 promjena iz datoteke
+2025-08-23 18:05:53.127 [JavaFX Application Thread] INFO  hr.tvz.java.services.ClientService - Dohvaćeno 1 klijenata
+2025-08-23 18:05:53.127 [JavaFX Application Thread] INFO  h.t.j.c.ClientManagementController - Učitano 1 klijenata
+2025-08-23 18:05:59.364 [JavaFX Application Thread] INFO  h.t.j.c.AdminDashboardController - Prikaz povijesti promjena
+2025-08-23 18:05:59.377 [JavaFX Application Thread] INFO  h.t.j.c.ChangeHistoryController - Inicijalizacija Change History kontrolera
+2025-08-23 18:05:59.378 [JavaFX Application Thread] INFO  h.t.j.c.ChangeHistoryController - Učitano 1 promjena
+2025-08-23 18:06:02.011 [JavaFX Application Thread] INFO  h.t.j.c.AdminDashboardController - Otvaranje forme za novu preferenciju
+2025-08-23 18:06:02.041 [JavaFX Application Thread] INFO  h.t.j.c.PreferenceFormController - Inicijalizacija Preference Form kontrolera
+2025-08-23 18:06:02.041 [JavaFX Application Thread] INFO  hr.tvz.java.entities.Repository - Kreiran repozitorij za: Client
+2025-08-23 18:06:02.042 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Učitano 1 promjena iz datoteke
+2025-08-23 18:06:02.042 [JavaFX Application Thread] INFO  hr.tvz.java.entities.Repository - Kreiran repozitorij za: Preference
+2025-08-23 18:06:02.043 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Učitano 1 promjena iz datoteke
+2025-08-23 18:06:02.046 [JavaFX Application Thread] INFO  hr.tvz.java.services.ClientService - Dohvaćeno 1 klijenata
+2025-08-23 18:06:05.957 [JavaFX Application Thread] INFO  hr.tvz.java.services.ServiceService - Dohvaćeno 3 usluga
+2025-08-23 18:06:12.882 [JavaFX Application Thread] INFO  h.t.java.database.DatabaseConnection - Izvršen update, broj promjena: 1
+2025-08-23 18:06:12.883 [JavaFX Application Thread] INFO  hr.tvz.java.entities.Repository - Spremljen entitet Preference s ID-jem 1
+2025-08-23 18:06:12.888 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Promjene spremljene u datoteku: data/preference_changes.dat
+2025-08-23 18:06:12.889 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Zaobilježena promjena: null -> Rating: 4 za polje created
+2025-08-23 18:06:12.889 [JavaFX Application Thread] INFO  h.t.java.services.PreferenceService - Nova preferencija spremljena za klijenta ID: 1
+2025-08-23 18:06:14.122 [JavaFX Application Thread] INFO  h.t.j.c.PreferenceFormController - Spremljena preferencija: Client nino - Item 1 - Rating 4
+2025-08-23 18:06:20.436 [JavaFX Application Thread] INFO  h.t.j.c.AdminDashboardController - Prikaz povijesti promjena
+2025-08-23 18:06:20.443 [JavaFX Application Thread] INFO  h.t.j.c.ChangeHistoryController - Inicijalizacija Change History kontrolera
+2025-08-23 18:06:20.443 [JavaFX Application Thread] INFO  h.t.j.c.ChangeHistoryController - Učitano 1 promjena
+2025-08-23 18:06:42.323 [JavaFX Application Thread] INFO  hr.tvz.java.services.ProductService - Dohvaćeno 3 proizvoda
+2025-08-23 18:06:46.799 [JavaFX Application Thread] INFO  h.t.java.database.DatabaseConnection - Izvršen update, broj promjena: 1
+2025-08-23 18:06:46.800 [JavaFX Application Thread] INFO  hr.tvz.java.entities.Repository - Spremljen entitet Preference s ID-jem 2
+2025-08-23 18:06:46.802 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Promjene spremljene u datoteku: data/preference_changes.dat
+2025-08-23 18:06:46.802 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Zaobilježena promjena: null -> Rating: 4 za polje created
+2025-08-23 18:06:46.802 [JavaFX Application Thread] INFO  h.t.java.services.PreferenceService - Nova preferencija spremljena za klijenta ID: 1
+2025-08-23 18:06:48.114 [JavaFX Application Thread] INFO  h.t.j.c.PreferenceFormController - Spremljena preferencija: Client nino - Item 3 - Rating 4
+2025-08-23 18:06:55.355 [JavaFX Application Thread] INFO  h.t.j.c.ChangeHistoryController - Osvježavanje podataka
+2025-08-23 18:06:55.357 [JavaFX Application Thread] INFO  h.t.j.c.ChangeHistoryController - Učitano 1 promjena
+2025-08-23 18:06:55.980 [JavaFX Application Thread] INFO  h.t.j.c.ChangeHistoryController - Osvježavanje podataka
+2025-08-23 18:06:55.982 [JavaFX Application Thread] INFO  h.t.j.c.ChangeHistoryController - Učitano 1 promjena
+2025-08-23 18:06:56.206 [JavaFX Application Thread] INFO  h.t.j.c.ChangeHistoryController - Osvježavanje podataka
+2025-08-23 18:06:56.207 [JavaFX Application Thread] INFO  h.t.j.c.ChangeHistoryController - Učitano 1 promjena
+2025-08-23 18:06:56.400 [JavaFX Application Thread] INFO  h.t.j.c.ChangeHistoryController - Osvježavanje podataka
+2025-08-23 18:06:56.401 [JavaFX Application Thread] INFO  h.t.j.c.ChangeHistoryController - Učitano 1 promjena
+2025-08-23 18:07:07.448 [JavaFX Application Thread] INFO  h.t.j.c.AdminDashboardController - Prikaz klijenata
+2025-08-23 18:07:07.457 [JavaFX Application Thread] INFO  h.t.j.c.ClientManagementController - Inicijalizacija Client Management kontrolera
+2025-08-23 18:07:07.457 [JavaFX Application Thread] INFO  hr.tvz.java.entities.Repository - Kreiran repozitorij za: Client
+2025-08-23 18:07:07.459 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Učitano 1 promjena iz datoteke
+2025-08-23 18:07:07.461 [JavaFX Application Thread] INFO  hr.tvz.java.services.ClientService - Dohvaćeno 1 klijenata
+2025-08-23 18:07:07.462 [JavaFX Application Thread] INFO  h.t.j.c.ClientManagementController - Učitano 1 klijenata
+2025-08-23 18:07:20.087 [JavaFX Application Thread] INFO  h.t.java.controllers.BaseController - Korisnik admin se odjavljuje
+2025-08-23 18:07:20.087 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Korisnik admin odjavljen
+2025-08-23 18:07:20.093 [JavaFX Application Thread] INFO  h.t.java.controllers.LoginController - Inicijalizacija login kontrolera
+2025-08-23 18:07:26.070 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Pokušaj prijave korisnika: analyst
+2025-08-23 18:07:26.389 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Korisnik analyst uspješno prijavljen
+2025-08-23 18:07:26.389 [JavaFX Application Thread] INFO  h.t.java.controllers.LoginController - Uspješna prijava korisnika: analyst
+2025-08-23 18:07:26.398 [JavaFX Application Thread] INFO  h.t.j.c.AnalystDashboardController - Inicijalizacija Analyst Dashboard kontrolera
+2025-08-23 18:07:34.552 [JavaFX Application Thread] INFO  h.t.j.c.AnalystDashboardController - Primjena filtera
+2025-08-23 18:07:34.554 [JavaFX Application Thread] INFO  h.t.j.c.AnalystDashboardController - Odabrana kategorija: Konzultacije
+2025-08-23 18:07:38.431 [JavaFX Application Thread] INFO  h.t.j.c.AnalystDashboardController - Prikaz klijenata (read-only)
+2025-08-23 18:07:42.240 [JavaFX Application Thread] INFO  h.t.j.c.AnalystDashboardController - Prikaz proizvoda (read-only)
+2025-08-23 18:07:44.733 [JavaFX Application Thread] INFO  h.t.j.c.AnalystDashboardController - Prikaz top proizvoda
+2025-08-23 18:07:49.256 [JavaFX Application Thread] INFO  h.t.j.c.AnalystDashboardController - Izvoz izvještaja
+2025-08-23 18:08:00.050 [JavaFX Application Thread] INFO  h.t.java.controllers.BaseController - Korisnik analyst se odjavljuje
+2025-08-23 18:08:00.050 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Korisnik analyst odjavljen
+2025-08-23 18:08:00.055 [JavaFX Application Thread] INFO  h.t.java.controllers.LoginController - Inicijalizacija login kontrolera
+2025-08-23 18:08:02.443 [JavaFX Application Thread] INFO  hr.tvz.java.main.Main - Zatvaranje aplikacije
+2025-08-23 18:08:02.443 [JavaFX Application Thread] INFO  hr.tvz.java.main.Main - Zaustavljanje pozadinskih niti
+2025-08-23 18:08:02.443 [JavaFX Application Thread] INFO  h.t.java.threads.NotificationThread - NotificationThread zaustavljena
+2025-08-23 18:08:02.444 [NotificationThread] INFO  h.t.java.threads.NotificationThread - NotificationThread prekinuta
+2025-08-23 18:08:02.444 [JavaFX Application Thread] INFO  h.t.j.threads.ReportGeneratorThread - ReportGeneratorThread zaustavljena
+2025-08-23 18:08:02.444 [NotificationThread] INFO  h.t.java.threads.NotificationThread - Notification thread završena
+2025-08-23 18:08:02.444 [JavaFX Application Thread] INFO  h.t.java.threads.ChangeLoggerThread - ChangeLoggerThread zaustavljena
+2025-08-23 18:08:02.444 [ChangeLoggerThread] INFO  h.t.java.threads.ChangeLoggerThread - ChangeLoggerThread prekinuta
+2025-08-23 18:08:02.444 [ChangeLoggerThread] INFO  h.t.java.threads.ChangeLoggerThread - ChangeLoggerThread završena
+2025-08-23 18:08:02.450 [ReportGeneratorThread] INFO  h.t.j.threads.ReportGeneratorThread - ReportGeneratorThread završena

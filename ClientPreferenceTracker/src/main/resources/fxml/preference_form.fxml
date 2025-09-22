@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="hr.tvz.java.controllers.PreferenceFormController"
+            prefHeight="500.0" prefWidth="600.0">
+
+    <top>
+        <Label text="Nova preferencija" style="-fx-font-size: 20px; -fx-font-weight: bold;">
+            <BorderPane.margin>
+                <Insets top="20" left="20" bottom="20"/>
+            </BorderPane.margin>
+        </Label>
+    </top>
+
+    <center>
+        <VBox spacing="15">
+            <padding>
+                <Insets top="10" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <!-- Klijent -->
+            <VBox spacing="5">
+                <Label text="Klijent:" style="-fx-font-weight: bold;"/>
+                <ComboBox fx:id="clientCombo" prefWidth="400" promptText="Odaberite klijenta"/>
+            </VBox>
+
+            <!-- Tip stavke -->
+            <HBox spacing="20">
+                <VBox spacing="5">
+                    <Label text="Tip:" style="-fx-font-weight: bold;"/>
+                    <ComboBox fx:id="itemTypeCombo" prefWidth="180" promptText="Odaberite tip"/>
+                </VBox>
+
+                <VBox spacing="5" HBox.hgrow="ALWAYS">
+                    <Label text="Stavka:" style="-fx-font-weight: bold;"/>
+                    <ComboBox fx:id="itemCombo" prefWidth="400" promptText="Najprije odaberite tip"/>
+                </VBox>
+            </HBox>
+
+            <!-- Rating -->
+            <VBox spacing="5">
+                <Label text="Ocjena:" style="-fx-font-weight: bold;"/>
+                <HBox spacing="20" alignment="CENTER_LEFT">
+                    <Slider fx:id="ratingSlider" prefWidth="300"/>
+                    <Label fx:id="ratingLabel" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+                </HBox>
+            </VBox>
+
+            <!-- Napomene -->
+            <VBox spacing="5">
+                <Label text="Napomene:" style="-fx-font-weight: bold;"/>
+                <TextArea fx:id="notesArea" prefRowCount="4" wrapText="true"
+                          promptText="Unesite dodatne napomene (opcionalno)"/>
+            </VBox>
+
+            <!-- Dugmad -->
+            <HBox spacing="10" alignment="CENTER">
+                <Button fx:id="saveButton" text="SPREMI" onAction="#handleSave"
+                        prefWidth="150" styleClass="primary-button"/>
+                <Button fx:id="clearButton" text="OČISTI" onAction="#handleClear"
+                        prefWidth="150"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

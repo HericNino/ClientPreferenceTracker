@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="hr.tvz.java.controllers.AnalystDashboardController"
+            prefHeight="700.0" prefWidth="1000.0">
+
+    <top>
+        <VBox>
+            <MenuBar>
+                <Menu text="Datoteka">
+                    <MenuItem text="Odjava" onAction="#handleLogout"/>
+                </Menu>
+                <Menu text="Pregled">
+                    <MenuItem text="Preferencije" onAction="#showPreferences"/>
+                    <MenuItem text="Povijest promjena" onAction="#showChangeHistory"/>
+                    <MenuItem text="Izvještaji" onAction="#showReports"/>
+                </Menu>
+                <Menu text="Pomoć">
+                    <MenuItem text="O aplikaciji" onAction="#showAbout"/>
+                </Menu>
+            </MenuBar>
+
+            <ToolBar>
+                <Label text="Analyst Dashboard"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label text="Korisnik: "/>
+                <Label fx:id="userLabel" style="-fx-font-weight: bold;"/>
+                <Label text=" | Uloga: "/>
+                <Label fx:id="roleLabel" style="-fx-font-weight: bold;"/>
+                <Separator/>
+                <Button text="Odjava" onAction="#handleLogout"/>
+            </ToolBar>
+        </VBox>
+    </top>
+
+    <center>
+        <TabPane fx:id="mainTabPane">
+            <Tab text="Pregled" closable="false">
+                <VBox spacing="20">
+                    <padding>
+                        <Insets top="20" right="20" bottom="20" left="20"/>
+                    </padding>
+
+                    <Label text="Dobrodošli!" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+                    <Label text="Kao analyst imate read-only pristup podacima."/>
+
+                    <Separator/>
+
+                    <Label text="Dostupne opcije:" style="-fx-font-weight: bold;"/>
+
+                    <VBox spacing="10">
+                        <Button text="Pregledaj preferencije" onAction="#showPreferences" prefWidth="200"/>
+                        <Button text="Pregledaj povijest promjena" onAction="#showChangeHistory" prefWidth="200"/>
+                        <Button text="Generirani izvještaji" onAction="#showReports" prefWidth="200"/>
+                    </VBox>
+                </VBox>
+            </Tab>
+        </TabPane>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-background-color: #e0e0e0; -fx-padding: 5;">
+            <padding>
+                <Insets left="10" right="10" top="5" bottom="5"/>
+            </padding>
+            <Label text="Client Preference Tracker v1.0 - TVZ 2024/2025"/>
+        </HBox>
+    </bottom>
+</BorderPane>

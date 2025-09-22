@@ -1,0 +1,40 @@
+2025-09-04 23:31:11.947 [JavaFX Application Thread] INFO  hr.tvz.java.main.Main - Pokretanje aplikacije Client Preference Tracker
+2025-09-04 23:31:11.965 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Učitano 2 korisnika
+2025-09-04 23:31:12.108 [JavaFX Application Thread] INFO  h.t.java.controllers.LoginController - Inicijalizacija login kontrolera
+2025-09-04 23:31:12.386 [JavaFX Application Thread] INFO  hr.tvz.java.main.Main - Pokretanje pozadinskih niti
+2025-09-04 23:31:12.387 [NotificationThread] INFO  h.t.java.threads.NotificationThread - NotificationThread pokrenuta
+2025-09-04 23:31:12.531 [JavaFX Application Thread] INFO  h.t.java.database.DatabaseConnection - Uspjesno povezano s bazom podataka
+2025-09-04 23:31:12.531 [JavaFX Application Thread] INFO  hr.tvz.java.entities.Repository - Kreiran repozitorij za: Preference
+2025-09-04 23:31:12.551 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Učitano 9 promjena iz datoteke
+2025-09-04 23:31:12.551 [ReportGeneratorThread] INFO  h.t.j.threads.ReportGeneratorThread - ReportGeneratorThread pokrenuta
+2025-09-04 23:31:12.552 [pool-3-thread-1] INFO  h.t.j.threads.ReportGeneratorThread - Početak generiranja izvještaja
+2025-09-04 23:31:12.552 [JavaFX Application Thread] INFO  h.t.java.threads.ChangeLoggerThread - Učitano 1 postojećih promjena
+2025-09-04 23:31:12.553 [ChangeLoggerThread] INFO  h.t.java.threads.ChangeLoggerThread - ChangeLoggerThread pokrenuta
+2025-09-04 23:31:12.586 [pool-3-thread-1] INFO  h.t.j.threads.ReportGeneratorThread - Izvještaj spremljen: /Users/ninoheric/Desktop/preferencetracker/ClientPreferenceTracker/reports/report_20250904_233112.txt
+2025-09-04 23:31:12.587 [pool-3-thread-1] INFO  h.t.j.threads.ReportGeneratorThread - Izvještaj generiran s 0 stavki
+2025-09-04 23:31:12.587 [NotificationThread] INFO  h.t.java.threads.NotificationThread - Procesuiranje notifikacije tipa : REPORT
+2025-09-04 23:31:12.587 [NotificationThread] INFO  h.t.java.threads.NotificationThread - Notifikacija poslana na 0 primatelja
+2025-09-04 23:31:15.348 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Pokušaj prijave korisnika: admin
+2025-09-04 23:31:15.789 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Korisnik admin uspješno prijavljen
+2025-09-04 23:31:15.790 [JavaFX Application Thread] INFO  h.t.java.controllers.LoginController - Uspješna prijava korisnika: admin
+2025-09-04 23:31:15.811 [JavaFX Application Thread] INFO  h.t.j.c.AdminDashboardController - Inicijalizacija Admin Dashboard kontrolera
+2025-09-04 23:31:15.812 [JavaFX Application Thread] INFO  hr.tvz.java.entities.Repository - Kreiran repozitorij za: Client
+2025-09-04 23:31:15.815 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Učitano 2 promjena iz datoteke
+2025-09-04 23:31:15.815 [JavaFX Application Thread] INFO  hr.tvz.java.entities.Repository - Kreiran repozitorij za: Preference
+2025-09-04 23:31:15.817 [JavaFX Application Thread] INFO  hr.tvz.java.entities.ChangeTracker - Učitano 9 promjena iz datoteke
+2025-09-04 23:31:15.819 [JavaFX Application Thread] INFO  hr.tvz.java.services.ClientService - Dohvaćeno 2 klijenata
+2025-09-04 23:31:15.821 [JavaFX Application Thread] INFO  hr.tvz.java.services.ProductService - Dohvaćeno 3 proizvoda
+2025-09-04 23:31:15.823 [JavaFX Application Thread] INFO  h.t.j.c.AdminDashboardController - Statistike učitane: 2 klijenata, 3 proizvoda, 8 preferencija
+2025-09-04 23:31:15.824 [DataRefreshThread] INFO  h.tvz.java.threads.DataRefreshThread - DataRefreshThread pokrenuta s intervalom 30000 ms
+2025-09-04 23:31:23.571 [JavaFX Application Thread] INFO  h.t.java.controllers.BaseController - Korisnik admin se odjavljuje
+2025-09-04 23:31:23.571 [JavaFX Application Thread] INFO  h.t.j.services.AuthenticationService - Korisnik admin odjavljen
+2025-09-04 23:31:23.576 [JavaFX Application Thread] INFO  h.t.java.controllers.LoginController - Inicijalizacija login kontrolera
+2025-09-04 23:31:24.413 [JavaFX Application Thread] INFO  hr.tvz.java.main.Main - Zatvaranje aplikacije
+2025-09-04 23:31:24.413 [JavaFX Application Thread] INFO  hr.tvz.java.main.Main - Zaustavljanje pozadinskih niti
+2025-09-04 23:31:24.413 [JavaFX Application Thread] INFO  h.t.java.threads.NotificationThread - NotificationThread zaustavljena
+2025-09-04 23:31:24.414 [NotificationThread] INFO  h.t.java.threads.NotificationThread - NotificationThread prekinuta
+2025-09-04 23:31:24.414 [JavaFX Application Thread] INFO  h.t.j.threads.ReportGeneratorThread - ReportGeneratorThread zaustavljena
+2025-09-04 23:31:24.414 [NotificationThread] INFO  h.t.java.threads.NotificationThread - Notification thread završena
+2025-09-04 23:31:24.414 [JavaFX Application Thread] INFO  h.t.java.threads.ChangeLoggerThread - ChangeLoggerThread zaustavljena
+2025-09-04 23:31:24.414 [ChangeLoggerThread] INFO  h.t.java.threads.ChangeLoggerThread - ChangeLoggerThread prekinuta
+2025-09-04 23:31:24.415 [ChangeLoggerThread] INFO  h.t.java.threads.ChangeLoggerThread - ChangeLoggerThread završena

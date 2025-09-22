@@ -1,0 +1,3 @@
+# Format: ID|USERNAME|PASSWORD_HASH|FULL_NAME|EMAIL|ROLE
+1|admin|$2a$12$HdnJbbYrSTl65exdM.Iw0OYJLAOUnsptCJVZlKGSMU/Uia2dNpjBa|Administrator|admin@tvz.hr|ADMIN
+2|analyst|$2a$12$JAAYlyLe37sh1YTW7vdbBOLkq9E4inFqwvgZB0wrcJKxz5jNW1g62|Ana Litic|ana.litic@tvz.hr|ANALYST

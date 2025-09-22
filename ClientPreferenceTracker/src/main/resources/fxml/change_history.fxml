@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="hr.tvz.java.controllers.ChangeHistoryController"
+            prefHeight="600.0" prefWidth="1000.0">
+
+    <top>
+        <ToolBar>
+            <Label text="Povijest promjena" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Osvježi" onAction="#refreshData"/>
+        </ToolBar>
+    </top>
+
+    <center>
+        <TableView fx:id="changesTable">
+            <columns>
+                <TableColumn fx:id="timestampColumn" text="Vrijeme" prefWidth="150"/>
+                <TableColumn fx:id="entityTypeColumn" text="Tip entiteta" prefWidth="100"/>
+                <TableColumn fx:id="entityIdColumn" text="ID" prefWidth="60"/>
+                <TableColumn fx:id="fieldNameColumn" text="Polje" prefWidth="120"/>
+                <TableColumn fx:id="oldValueColumn" text="Stara vrijednost" prefWidth="200"/>
+                <TableColumn fx:id="newValueColumn" text="Nova vrijednost" prefWidth="200"/>
+                <TableColumn fx:id="changedByColumn" text="Korisnik" prefWidth="120"/>
+            </columns>
+            <columnResizePolicy>
+                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+            </columnResizePolicy>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <padding>
+                <Insets left="10" right="10" top="5" bottom="5"/>
+            </padding>
+            <Label fx:id="countLabel" text="Ukupno promjena: 0"/>
+        </HBox>
+    </bottom>
+</BorderPane>

@@ -1,0 +1,28 @@
+=====================================
+         Izvještaj preferencija
+=====================================
+Generirano: 31.08.2025 16:49:32
+
+TOP PROIZVODI/USLUGE PO OCJENI:
+--------------------------------
+ 1. PRODUCT #2 (4.0⭐ od 1 klijenata)
+    Tip: PRODUCT
+    Prosječna ocjena: 4.00 ⭐
+    Broj ocjena: 1
+    5 zvjezdica: 0 | 1 zvjezdica: 0
+
+ 2. SERVICE #1 (4.0⭐ od 1 klijenata)
+    Tip: SERVICE
+    Prosječna ocjena: 4.00 ⭐
+    Broj ocjena: 1
+    5 zvjezdica: 0 | 1 zvjezdica: 0
+
+ 3. PRODUCT #3 (4.0⭐ od 1 klijenata)
+    Tip: PRODUCT
+    Prosječna ocjena: 4.00 ⭐
+    Broj ocjena: 1
+    5 zvjezdica: 0 | 1 zvjezdica: 0
+
+=====================================
+Kraj izvještaja
+

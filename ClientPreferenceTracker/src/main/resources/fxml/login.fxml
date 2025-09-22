@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="hr.tvz.java.controllers.LoginController"
+            prefHeight="400.0" prefWidth="350.0">
+
+    <center>
+        <VBox fx:id="loginBox" alignment="CENTER" spacing="15.0" maxWidth="250.0">
+            <padding>
+                <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+            </padding>
+
+            <Label text="Client Preference Tracker" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+            <Label text="Prijavite se" style="-fx-font-size: 14px;"/>
+
+            <Label fx:id="errorLabel" textFill="RED" visible="false"/>
+
+            <VBox spacing="5.0">
+                <Label text="Korisničko ime:"/>
+                <TextField fx:id="usernameField" promptText="Unesite korisničko ime"/>
+            </VBox>
+
+            <VBox spacing="5.0">
+                <Label text="Lozinka:"/>
+                <PasswordField fx:id="passwordField" promptText="Unesite lozinku"/>
+            </VBox>
+
+            <Button fx:id="loginButton" text="PRIJAVA" onAction="#handleLogin" prefWidth="150.0"/>
+            <ProgressIndicator fx:id="loadingIndicator" visible="false" prefWidth="30.0" prefHeight="30.0"/>
+        </VBox>
+    </center>
+</BorderPane>
